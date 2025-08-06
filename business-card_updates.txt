@@ -1,0 +1,7 @@
+Update on 2023-05-28 09:59:27: Optimize business-card for mobile
+Update on 2023-01-13 18:30:51: Add tests to business-card
+Update on 2023-12-22 09:24:14: Update business-card functionality
+Update on 2023-04-28 14:15:55: Fix bug in business-card
+Update on 2023-05-27 15:55:42: Fix styling in business-card
+Update on 2023-11-14 09:25:46: Fix bug in business-card
+Update on 2023-10-07 12:48:16: Add new feature to business-card
